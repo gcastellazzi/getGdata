@@ -24,6 +24,10 @@ python app.py
 4. Stop capture when finished, then start a new curve for additional traces.
 5. Export CSV.
 
+## Example
+
+![Example curve digitization](Screenshot_example.png)
+
 ## Output format
 
 CSV columns: `curve_id`, `point_index`, `x`, `y`.
